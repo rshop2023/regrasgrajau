@@ -6,7 +6,7 @@
 
 | Regra                           | Sul            | Norte           |
 | ------------------------------- | -------------- | --------------- |
-| Assalto de rua                  | **Proibido**   | **23:00–06:00** |
+| Assalto de rua                  | **Permitido**  | **23:00–06:00** |
 | Armamento em ação de rua / fuga | Só **pistola** | **Qualquer**    |
 
 Detalhes:
