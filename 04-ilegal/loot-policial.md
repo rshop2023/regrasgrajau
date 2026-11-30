@@ -8,7 +8,7 @@
 * Ações dentro de Qg
 * ações Blipadas
 
-O loot nestes locais assima esta permitido respeitando o perimetro aberto, ou seja pode lotear corpos dentro da area vermelha da ação caso não tenha perimetro em aberto somente dentro do local exemplo dentro da favela, dentro do qg
+O loot nestes locais acima esta permitido respeitando o perimetro aberto, ou seja pode lotear corpos dentro da area vermelha da ação caso não tenha perimetro em aberto somente dentro do local exemplo dentro da favela, dentro do qg
 {% endstep %}
 
 {% step %}
