@@ -15,6 +15,7 @@
   * [mecanica](03-legal/mecanica.md)
 * [04-ilegal](04-ilegal/README.md)
   * [airdrop](04-ilegal/airdrop.md)
+  * [Loot Policial](04-ilegal/loot-policial.md)
   * [ação](04-ilegal/acao.md)
   * [Carro Forte](04-ilegal/carro-forte.md)
   * [assalto de rua](04-ilegal/assalto-de-rua.md)
