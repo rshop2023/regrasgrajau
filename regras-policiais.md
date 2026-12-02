@@ -27,7 +27,7 @@ Liberado se o fugitivo:
 **Não liberar Código 3 só para:**
 
 * Suspeito cair da moto, perder controle, abandonar veículo e fugir a pé (priorizar abordagem / cabeçada). Acidente grave: voltar para a moto logo após cair = RP medíocre.
-* Sair do carro e entrar em outro para continuar fuga Liberado codigo 3
+* Sair do carro e outro pestar ajuda para continuar fuga Liberado codigo 3
 * Forçar queda, gerar vantagem injusta ou encerrar fuga de forma irrealista.
 
 ### Código 5
