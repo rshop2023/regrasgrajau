@@ -14,7 +14,7 @@
 
 ## Legal
 
-* [Regras policiais](regras-policiais.md)
+* [Regras policiais](05-policiais.md)
 * [Empregos](03-legal/empregos.md)
 * [Mecânica](03-legal/mecanica.md)
 
@@ -30,4 +30,4 @@
 
 ## Mapa e horários
 
-* [Zonas Norte e Sul](05-mapa/zonas-norte-sul.md)
+* [Zonas Norte e Sul](06-mapa/zonas-norte-sul.md)
