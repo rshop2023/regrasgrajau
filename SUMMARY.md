@@ -28,6 +28,5 @@
 * [05-Policiais](05-policiais.md)
 * [06-mapa](06-mapa/README.md)
   * [zonas norte sul](06-mapa/zonas-norte-sul.md)
-* [07-Porte armas](07-porte-armas/README.md)
-  * [zonas norte sul](07-porte-armas/zonas-norte-sul.md)
+* [07-Porte armas](07-porte-armas.md)
 * [SUMMARY](summary.md)
